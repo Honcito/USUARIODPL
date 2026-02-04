@@ -1,0 +1,13 @@
+# INFORMACIÓN DEL PROYECTO - DPL
+# Versión: 2.0 (Rama: feature/version2)
+# Autor: usuariodpl
+
+DESCRIPCIÓN:
+Este repositorio contiene la estructura web básica para el módulo de Despliegue de Aplicaciones Web.
+
+CAMBIOS EN ESTA RAMA:
+- Actualización del archivo index.html con nuevas secciones.
+- Creación de este archivo info.txt
+
+NOTAS:
+Este archivo sirve como registro de cambios (changelog) interno para el equipo de desarrollo.
